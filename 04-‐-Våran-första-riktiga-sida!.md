@@ -9,7 +9,7 @@ from page import Page, Pages
 Lägg märke till att vi nu, bland annat, importerar klassen "Page" som vi precis har skapat i page.py
 
 <br><br>
-Och sen skapar vi en ny sida genom att skapa en ny klass som "ärver" egenskaper och funktioner ifrån våran Page klass.
+Och sen skapar vi en ny sida genom att skapa en ny klass som "ärver" egenskaper och metoder ifrån våran Page klass.
 ```
 class StartPage(Page):
 
@@ -19,7 +19,7 @@ class StartPage(Page):
 Nu har vi en ny klass som ärver ifrån Page och när vi initierar så hänvisar vi vidare till __init__ funktionen i Page klassen.
 
 <br><br>
-Eftersom vi i Page-klassen satte funktionerna render() och hangle_events() som abstrakta så måste vi skapa de funktionerna här med riktigt innehåll.
+Eftersom vi i Page-klassen satte metoderna render() och hangle_events() som abstrakta så måste vi skapa de metoderna här med riktigt innehåll.
 ```
     def render(self, screen: pygame.Surface):
         # Rita ut en vit spelplan
