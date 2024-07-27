@@ -28,7 +28,7 @@ Så loopen börjar såhär
 while 1:
     event_list = pygame.event.get()
 ```
-Att nu hantera händelser som knapptryckningar är nu väldigt enkelt, bara låta nuvarande sida ta hand om det, vi har ju funktionen handle_events()
+Att nu hantera händelser som knapptryckningar är nu väldigt enkelt, bara låta nuvarande sida ta hand om det, vi har ju metoden handle_events()
 Så lägg till
 ```
     # Hantera knapptryckningar.
