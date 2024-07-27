@@ -51,7 +51,7 @@ I render() funktionen ska vi också ändra. Texten ska vara "Game Over" iställe
 Men här vill vi ju även skriva ut hur många väggar det var som man klarade. Därför lägger vi till en andra textrad under 
 ```
         text = "Game over"
-        text2 = f"You did {self.walls_completed} walls."
+        text2 = f"You completed {self.walls_completed} walls."
 ```
 
 Denna andra textrad, text2, behöver vi räkna hur många pixlar den ska vara, och sen skapa en bild av texten och sedan placera texten på skärmen
