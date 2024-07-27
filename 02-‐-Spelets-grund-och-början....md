@@ -1,5 +1,5 @@
 #  main.py
-Innan vi kastar oss över koden så börja med att skapa en ny map till projektet och i den mappen ska vi skapa filen main.py
+I mappen till vårat projekt ska vi skapa filen main.py
 Filen main.py är den filen som är själva spelet, det är denna fil vi ska starta när vi vill köra och testa spelet.
 
 Börja med att lägga till:
