@@ -20,4 +20,4 @@ all_pages[Pages.Play] = PlayPage(all_pages, screen, myfont)
 
 ***
 ### Kör spelet!
-När vi nu provkör så kommer vi först till startsidan, kan klicka oss vidare till spelsidan och flyga runt med vårat flygplan. Men vi kan aldrig dö, och vi kommer därför aldrig till GameOver sidan. Låt oss fixa genom att skapa väggen som ska ramla ner, skapa en ny fil som heter wall.py
+När vi nu provkör så kommer vi först till startsidan, kan klicka oss vidare till spelsidan och flyga runt med vårat flygplan. Men vi kan aldrig dö, och vi kommer därför aldrig till GameOver sidan. Låt oss fixa genom att skapa väggen som ska ramla ner, skapa en ny fil som heter [wall.py](10-‐-Väggarna-som-ramlar)
