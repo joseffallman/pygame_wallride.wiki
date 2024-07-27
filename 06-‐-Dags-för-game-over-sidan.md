@@ -39,8 +39,9 @@ class StartPage(Page):
 ```
 
 ***
-Nu döpa om denna klass från startpage till GameOver så ändra raden `class StartPage(Page):` till `class GameOver(Page):`
-Vi ska också lägga till en variabel i klassen som vi senare ska kunna uppdatera till hur många väggar vi lyckades ta oss igenom. Så i __init__ funktionen under raden `        super().__init__(all_pages, screen, font)`
+Kopiera in det i gameover.py och döp om denna klass från startpage till GameOver så ändra raden `class StartPage(Page):` till `class GameOver(Page):`
+Vi ska också lägga till en variabel i klassen som vi senare ska kunna uppdatera till hur många väggar vi lyckades ta oss igenom.<br>
+Så i __init__ funktionen under raden `        super().__init__(all_pages, screen, font)`
 lägger vi till
 ```
         self.walls_completed: int = 0
@@ -51,4 +52,25 @@ Men här vill vi ju även skriva ut hur många väggar det var som man klarade. 
 ```
         text = "Game over"
         text2 = f"You did {self.walls_completed} walls."
+```
+
+Denna andra textrad, text2, behöver vi räkna hur många pixlar den ska vara, och sen skapa en bild av texten och sedan placera texten på skärmen
+```
+        text2_w, text2_h = self.myfont.size(text2)
+        textsurface2 = self.myfont.render(text2, False, (0,0,0))
+        screen.blit(textsurface2, (screen_w//2-text2_w/2, screen_h//2+text_h))
+```
+Uträkningen för vart på skärmen vi ska placera texten kanske ser lite invecklad ut men är ganska enkel. Vi delar skärmens bredd på två för att få mitten och tar halva textens bredd. Sen räknar vi ut mitten av höjden, men eftersom där redan står "Game Over" så plussar vi på höjden från första texten för att komma ner under den.
+> _Skärmens koordinater räknas från övre vänstra hörnet, och ökar neråt och åt höger._
+
+
+***
+
+I handle_events funktionen ska vi nu lägga till så man kommer tillbaka till Startskärmen om enter knappen trycks ned eller om fingret lyfts upp efter att ha tryckt på skärmen.
+Allra sist i gameover.py lägger vi till
+```
+            # Om tangen trycks ner och den tangenten är 'retur' eller om fingret lyfts upp från skärmen.
+            if (event.type == pygame.KEYDOWN and event.key == K_RETURN) or event.type == pygame.FINGERUP:
+                # Gå tillbaka till startskärmen
+                self.next_page = self.all_pages[Pages.Start]
 ```
