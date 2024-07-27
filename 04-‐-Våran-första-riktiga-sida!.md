@@ -47,3 +47,5 @@ Eftersom vi i Page-klassen satte funktionerna render() och hangle_events() som a
                 pygame.quit()
                 exit(0)
 ```
+
+Vi kan nu uppdatera main.py för att använda våran sida.
