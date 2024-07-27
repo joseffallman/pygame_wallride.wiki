@@ -46,4 +46,4 @@ while 1:
 ```
 
 Även om spelet nu fungerar så händer det ju inget roligt, INGET SYNS! Men det ska vi strax börja skapa. Först behöver vi veta att spelet ska ha tre olika sidor, en start sida, en sida där man spelar och en sida som säger att spelet är slut och hur många väggar man klarade flyga igenom.
-Därför behöver vi skapa en ny fil som heter page.py
+Därför behöver vi skapa en ny fil som heter [page.py](03-‐-Hur-ska-en-sida-se-ut...)
