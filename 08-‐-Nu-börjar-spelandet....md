@@ -179,4 +179,8 @@ Sen placerar vi ut denna bild på skärmytan på spelarens nya position.
         player_rect = screen.blit(playerImage, (self.player_x, self.player_y))
 ```
 
+***
+
+Nu är det dags att för ytterligare en [provkörning](09-‐-Provkörning-2)
+
 
