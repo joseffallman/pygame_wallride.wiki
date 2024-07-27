@@ -3,21 +3,21 @@ I **playpage.py** ska vi nu uppdatera lite för att kunna använda våran vägg.
 from wall import Wall
 ```
 
-### new() funktionen
-I new() funktionen ska vi skapa ett vägg instans och spara den. Lägg till följande rad
+### new() metoden
+I new() metoden ska vi skapa ett vägg instans och spara den. Lägg till följande rad
 ```
         self.wall = Wall(self.screen_w, self.screen_h)
 ```
 
-### update() funktionen
-Längst upp i update-funktionen ska vi även uppdatera väggen. Så efter `def update(self):` lägg till
+### update() metoden
+Längst upp i update-metoden ska vi även uppdatera väggen. Så efter `def update(self):` lägg till
 ```
         # Uppdatera väggen.
         self.wall.update()
 ```
 
-### render() funktionen
-Våran render() funktion ska vi nu förlänga med att rita ut väggen på skärmen, så längst ner i render() funktionen lägg till
+### render() metoden
+Våran render() metoden ska vi nu förlänga med att rita ut väggen på skärmen, så längst ner i render() metoden lägg till
 ```
         # Lägg till väggen på skärmen.
         self.wall.render(screen)
