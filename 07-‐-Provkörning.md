@@ -23,4 +23,4 @@ all_pages[Pages.GameOver] = GameOver(all_pages, screen, myfont)
 ```
 
 ***
-Spara allt och testa nu att köra main.py filen. Du borde nu kunna växla mellan två olika sidor genom att trycka enter eller trycka på skärmen. Kanske inte det bästa spel som finns, än så länge, men roligt att ha gjort något skälv. **NU** skapar vi spelsidan och skapar själva spelet. Som du säkert listat ut så är det dags att skapa en ny fil som heter playpage.py
+Spara allt och testa nu att köra main.py filen. Du borde nu kunna växla mellan två olika sidor genom att trycka enter eller trycka på skärmen. Kanske inte det bästa spel som finns, än så länge, men roligt att ha gjort något skälv. **NU** skapar vi spelsidan och skapar själva spelet. Som du säkert listat ut så är det dags att skapa en ny fil som heter [playpage.py](08-‐-Nu-börjar-spelandet...)
