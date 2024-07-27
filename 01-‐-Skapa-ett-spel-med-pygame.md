@@ -9,4 +9,4 @@ I telefonen går det att använda [Pydroid 3](https://play.google.com/store/apps
 
 Innan vi kastar oss över koden så börja med att skapa en ny map till projektet.
 ## Starta guiden.
-Börja med att gå till [första sidan](02-‐-Spelets-grund-och-början...)
+Börja med att skapa [första filen](02-‐-Spelets-grund-och-början...)
