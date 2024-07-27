@@ -1,5 +1,5 @@
 Filen gameover.py påminner väldigt mycket om startpage.py
-Vi skulle kunna böra med att kopiera allt ifrån startpage.py och sen ändra. Så här såg ju våran startpage.py ut:
+Vi skulle kunna börja med att kopiera allt ifrån startpage.py och sen ändra. Så här såg ju våran startpage.py ut:
 ```
 import pygame
 from pygame.locals import K_RETURN
@@ -39,7 +39,7 @@ class StartPage(Page):
 ```
 
 ***
-Kopiera in det i gameover.py och döp om denna klass från startpage till GameOver så ändra raden `class StartPage(Page):` till `class GameOver(Page):`
+Kopiera in detta i gameover.py och döp om denna klass från startpage till GameOver så ändra raden `class StartPage(Page):` till `class GameOver(Page):`
 Vi ska också lägga till en variabel i klassen som vi senare ska kunna uppdatera till hur många väggar vi lyckades ta oss igenom.<br>
 Så i __init__ funktionen under raden `        super().__init__(all_pages, screen, font)`
 lägger vi till
