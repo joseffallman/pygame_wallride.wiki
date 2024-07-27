@@ -22,7 +22,7 @@ Skapa klassen som ska hantera väggen och hålla reda på
 class Wall():
     def __init__(self, display_w: int, display_h: int):
 ```
-I init() funktionen behöver vi spara skärmens bredd och höjd, vi bestämmer också hur stort hål det ska vara.
+I init() metoden behöver vi spara skärmens bredd och höjd, vi bestämmer också hur stort hål det ska vara.
 ```
         self.display_w = display_w
         self.display_h = display_h
@@ -30,8 +30,8 @@ I init() funktionen behöver vi spara skärmens bredd och höjd, vi bestämmer o
 
         self.clear()
 ```
-Vi anropar även funktionen clear() så låt oss skapa den.
-### clear() funktionen
+Vi anropar även metoden clear() så låt oss skapa den.
+### clear() metoden
 ```
     def clear(self):
         """Nollställer position och hastighet och antal klarade."""
@@ -42,9 +42,9 @@ Vi anropar även funktionen clear() så låt oss skapa den.
         self.walls_completed = 0
         self.random_gap()
 ```
-Här sparar vi hur bred våran vägg bild är, och att den ska börja med ett negativt värde av bildens höjd minus ett för att hamna helt ovanför skärmen. Vi sätter att nuvarande position, self.y, är samma som start och att hastigheten, self.speed, är 2pixlar per uppdatering. Vi nollställer antal avklarade väggar och anropar ytterligare en ny funktion, random_gap() så låt oss skapa den.
+Här sparar vi hur bred våran vägg bild är, och att den ska börja med ett negativt värde av bildens höjd minus ett för att hamna helt ovanför skärmen. Vi sätter att nuvarande position, self.y, är samma som start och att hastigheten, self.speed, är 2pixlar per uppdatering. Vi nollställer antal avklarade väggar och anropar ytterligare en ny metod, random_gap() så låt oss skapa den.
 
-### random_gap() funktionen
+### random_gap() metoden
 Random_gap ska bara bestämma vart hålet ska börja, dvs hur många vägg-bilder ska vi rita ut innan det ska komma ett hål.
 ```
     def random_gap(self):
@@ -52,7 +52,7 @@ Random_gap ska bara bestämma vart hålet ska börja, dvs hur många vägg-bilde
         self.gap = randint(0, self.display_w // self.img_width - self.gap_width)
 ```
 
-### update() funktionen
+### update() metoden
 Update klassen ska köras för varje uppdatering av skärmen. Här Flyttar vi väggens y-position lika många steg som hastigheten är nu, self.speed. Och om vi hamnar utanför bilden så anser vi att det är en avklarad vägg och återställer y-positionen samt ökar hastigheten.
 ```
     def update(self):
@@ -65,9 +65,9 @@ Update klassen ska köras för varje uppdatering av skärmen. Här Flyttar vi v�
             self.walls_completed += 1
 ```
 
-### render() funktionen
+### render() metoden
 
-Funktionen render() ritar ut antal vägg bilder så att hela skärmens bredd täcks av dem, men gör ett uppehåll där hålet ska vara. Alla väggbilder sparas i self.walls listan för att senare kunna använda pygames funktion att upptäcka om rektanglar krockar.
+Metoden render() ritar ut antal vägg bilder så att hela skärmens bredd täcks av dem, men gör ett uppehåll där hålet ska vara. Alla väggbilder sparas i self.walls listan för att senare kunna använda pygames funktion att upptäcka om rektanglar krockar.
 ```
     def render(self, screen: pygame.Surface):
         """Rita ut väggbilden om dess position är lägre eller högre än hålet."""
@@ -77,8 +77,8 @@ Funktionen render() ritar ut antal vägg bilder så att hela skärmens bredd tä
                 self.walls.append(screen.blit(wall, (i*self.img_width, self.y)))
 ```
 
-### collide() funktionen
-Denna funktion kontrollerar bara om några rektanglar krockar vid varandra och jämför spelarens bild-rektangel med dem som vi sparat för väggen.
+### collide() metoden
+Denna metod kontrollerar bara om några rektanglar krockar vid varandra och jämför spelarens bild-rektangel med dem som vi sparat för väggen.
 ```
     def collide(self, player_rect: pygame.Rect):
         """Kontrollera om spelaren krockar med väggen."""
