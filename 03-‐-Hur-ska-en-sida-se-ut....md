@@ -46,6 +46,6 @@ class Page(ABC):
         raise NotImplementedError
 ```
 
-Som du ser så är funktionerna render och hangle_events abstrakta och innehåller ingen egen kod. Detta är för att vi bara ser stommen här. Själva sidan kommer vi skapa nu, i en ny fil som heter startpage.py
+Som du ser så är funktionerna render och hangle_events abstrakta och innehåller ingen egen kod. Detta är för att vi bara ser stommen här. Själva sidan kommer vi skapa nu, i en ny fil som heter [startpage.py](04-‐-Våran-första-riktiga-sida!)
 
 
