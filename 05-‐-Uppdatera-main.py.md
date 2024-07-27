@@ -22,4 +22,38 @@ current_page: Page = all_pages[Pages.Start]
 ```
 
 ***
-Nu ska vi även uppdatera lite i våran spel loop.
+Nu ska vi även uppdatera lite i våran spel loop. Överst i spel loopen hämtar vi alla event som har hänt sen sist. Här sparar pygame t.ex. knapptryckningar eller touch på pekskärmen.
+Så loopen börjar såhär
+```
+while 1:
+    event_list = pygame.event.get()
+```
+Att nu hantera händelser som knapptryckningar är nu väldigt enkelt, bara låta nuvarande sida ta hand om det, vi har ju funktionen handle_events()
+Så lägg till
+```
+    # Hantera knapptryckningar.
+    current_page.handle_events(event_list, screen)
+```
+Vi vill att sidan ska uppdateras och ritas ut och placeras på våran skärm.
+```
+    # Uppdatera vad som ska synas.
+    current_page.update()
+
+    # Rita upp allt igen.
+    current_page.render(screen)
+
+    # Placera den uppskalade ritytan på skärmen.
+    display.blit(screen,(0,0))
+```
+
+Innan vi är färdiga med loopen så vill vi kunna byta sida. Det är också enkelt eftersom vi har definierat i våran Page-klass att vi ska ha en variabel som innehåller vilken nästa sida ska vara. Och om den sidan inte är samma som den sida vi är på så ska vi byta till nästa gång loopen körs. Detta gör vi med koden
+```
+    # Gå till nästa sida.
+    if current_page is not current_page.next_page:
+        new_page = current_page.next_page
+        current_page.restore()
+        current_page = new_page
+```
+
+Nu går det att testa att köra spelet. Tyvärr har vi ju inte skapat själva spel-sidan eller gameover sidan så inget roligt händer förutom att startsidans text visas på vit bakgrund.
+Så vi behöver skapa fler sidor, låt oss börja med att skapa en ny fil som får heta gameover.py
