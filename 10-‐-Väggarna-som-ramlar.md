@@ -92,4 +92,4 @@ Och returnerar sant om de krockar eller falskt om de är tillräckligt långt if
 ***
 
 ### Uppdatera spel sidan
-Nu är det dags att uppdatera spelsidan så vi kan dra nytta av våran vägg klass.
+Nu är det dags att [uppdatera spelsidan](11-‐-Uppdatera-playpage.py) så vi kan dra nytta av våran vägg klass.
