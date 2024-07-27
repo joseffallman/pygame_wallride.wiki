@@ -25,6 +25,7 @@ UP = 2
 DOWN = 3
 ```
 
+## PlayPage-klassen
 Precis som de två tidigare sidorna ska vi nu skapa en ny klass som ärver av Page klassen.
 ```
 class PlayPage(Page):
@@ -64,6 +65,7 @@ Då detta ska köras varje gång spelsidan återställs kan vi inte förlita oss
 
 
 ***
+### handle_events() funktionen
 Vi fortsätter med att skapa funktionen som ska hantera händelser, allts knapptryckningarna. handle_events() funktionen.
 ```
     def handle_events(self, events: list[pygame.event.Event], screen: pygame.Surface):
@@ -132,7 +134,7 @@ Lättare blir det när fingret släpps för då återställer vi listan
 
 
 ***
-
+### update() funktionen
 Även om tryckningarna nu är hanterade måste vi uppdatera spelarens position på skärmen.
 Nu ska vi skapa en update() funktion. Här uppdaterar vi spelarens rörelser.
 ```
@@ -156,7 +158,7 @@ Det är ju inte något konstigt. Räknar vi minus på spelarens position så åk
 
 
 ***
-
+### render() funktionen
 Det vi har kvar i PlayPage klassen är render() funktionen som ritar ut sakerna. Vi börjar med att skapa render() funktionen och fylla utan med vit bakgrund.
 ```
     def render(self, screen: pygame.Surface):
@@ -180,7 +182,7 @@ Sen placerar vi ut denna bild på skärmytan på spelarens nya position.
 ```
 
 ***
-
+### Mot provkörning
 Nu är det dags att för ytterligare en [provkörning](09-‐-Provkörning-2)
 
 
