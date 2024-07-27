@@ -34,13 +34,13 @@ class PlayPage(Page):
         super().__init__(all_pages, screen, font)
 ```
 
-Men nu ska vi passa på att spara screen variabeln vi får när vi instantierar PlayPage. Den kommer nämligen behövas alldeles strax i en funktion som vi ska göra som nollställer och återställer värden i spelet, låt oss kala den funktionen för new(). Lägg till i __init__ funktionen, under det vi har
+Men nu ska vi passa på att spara screen variabeln vi får när vi instantierar PlayPage. Den kommer nämligen behövas alldeles strax i en metod som vi ska göra som nollställer och återställer värden i spelet, låt oss kala den metoden för new(). Lägg till i __init__ metoden, under det vi har
 ```
         # Spara skärmen i en variabel för att återanvända den senare.
         self.screen = screen
         self.new()
 ```
-Så skapar vi funktionen new()
+Så skapar vi metoden new()
 ```
     def new(self):
         # Skapa en ny vägg med skärmens storlekar.
@@ -56,7 +56,7 @@ Så skapar vi funktionen new()
 Vi bestämmer här att spelaren ska börja i mitten och att inga tangenter eller fingrar ska uppfattas som nedtryckta från början.
 
 <br><br>
-Då detta ska köras varje gång spelsidan återställs kan vi inte förlita oss enbart på bas-klassens återställnings-funktion utan vi kompletterar den med ett anrop till våran new()-funktion. Så här
+Då detta ska köras varje gång spelsidan återställs kan vi inte förlita oss enbart på bas-klassens återställnings-metoden utan vi kompletterar den med ett anrop till våran new()-metoden. Så här
 ```
     def restore(self):
         super().restore()
@@ -65,8 +65,8 @@ Då detta ska köras varje gång spelsidan återställs kan vi inte förlita oss
 
 
 ***
-### handle_events() funktionen
-Vi fortsätter med att skapa funktionen som ska hantera händelser, allts knapptryckningarna. handle_events() funktionen.
+### handle_events() metoden
+Vi fortsätter med att skapa metoden som ska hantera händelser, allts knapptryckningarna. handle_events() metoden.
 ```
     def handle_events(self, events: list[pygame.event.Event], screen: pygame.Surface):
         # Hantera alla tangentryckningar och touch
@@ -134,9 +134,9 @@ Lättare blir det när fingret släpps för då återställer vi listan
 
 
 ***
-### update() funktionen
+### update() metoden
 Även om tryckningarna nu är hanterade måste vi uppdatera spelarens position på skärmen.
-Nu ska vi skapa en update() funktion. Här uppdaterar vi spelarens rörelser.
+Nu ska vi skapa en update() metoden. Här uppdaterar vi spelarens rörelser.
 ```
     def update(self):
         # Uppdatera spelarens position
@@ -158,8 +158,8 @@ Det är ju inte något konstigt. Räknar vi minus på spelarens position så åk
 
 
 ***
-### render() funktionen
-Det vi har kvar i PlayPage klassen är render() funktionen som ritar ut sakerna. Vi börjar med att skapa render() funktionen och fylla utan med vit bakgrund.
+### render() metoden
+Det vi har kvar i PlayPage klassen är render() metoden som ritar ut sakerna. Vi börjar med att skapa render() metoden och fylla utan med vit bakgrund.
 ```
     def render(self, screen: pygame.Surface):
         # Rita ut en vit spelplan
