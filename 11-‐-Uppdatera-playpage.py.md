@@ -42,5 +42,5 @@ Vill vi så kan vi även lägga till en text eller siffra på spelskärmen som s
 
 
 ***
-
-Spelet är nu klart.
+## Färdig
+Spelet är nu [klart.](12-‐-Allt-klart...)
