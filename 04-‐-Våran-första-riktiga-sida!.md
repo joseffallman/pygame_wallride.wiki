@@ -48,4 +48,4 @@ Eftersom vi i Page-klassen satte funktionerna render() och hangle_events() som a
                 exit(0)
 ```
 
-Vi kan nu uppdatera main.py för att använda våran sida.
+Vi kan nu uppdatera [main.py](05-‐-Uppdatera-main.py) för att använda våran sida.
