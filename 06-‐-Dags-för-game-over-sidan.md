@@ -75,4 +75,4 @@ Allra sist i gameover.py lägger vi till
                 self.next_page = self.all_pages[Pages.Start]
 ```
 
-Låt oss nu göra lite små ändringar för att kunna testa.
+Låt oss nu göra lite små ändringar för att kunna [testa.](07-‐-Provkörning)
