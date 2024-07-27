@@ -1,9 +1,4 @@
-# Hej
-Att skapa ett spel som fungerar både på datorn och på mobilen är inte så svårt som det först kan verka. Allt går förhållandevis smidigt med python och det färdiga biblioteket pygame. Följ denna guide så skapar vi ett enkelt flyga spel där man ska flyga genom "väggar" som ramlar ner uppifrån.
-För att hänga med i datorn behöver du ha python installerat och något att skriva textfiler med, tex Notepad eller [Notepad++](https://notepad-plus-plus.org/), även om jag rekommenderar ett IDE, tex [Visual Studio Code](https://code.visualstudio.com/).
-I telefonen går det att använda [Pydroid 3](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3&pcampaignid=web_share)
-
-##  main.py
+#  main.py
 Innan vi kastar oss över koden så börja med att skapa en ny map till projektet och i den mappen ska vi skapa filen main.py
 Filen main.py är den filen som är själva spelet, det är denna fil vi ska starta när vi vill köra och testa spelet.
 
