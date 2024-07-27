@@ -41,13 +41,14 @@ class StartPage(Page):
 ***
 Kopiera in detta i gameover.py och döp om denna klass från startpage till GameOver så ändra raden `class StartPage(Page):` till `class GameOver(Page):`
 Vi ska också lägga till en variabel i klassen som vi senare ska kunna uppdatera till hur många väggar vi lyckades ta oss igenom.<br>
-Så i __init__ funktionen under raden `        super().__init__(all_pages, screen, font)`
+Så i __init__ metoden under raden `        super().__init__(all_pages, screen, font)`
 lägger vi till
 ```
         self.walls_completed: int = 0
 ```
 
-I render() funktionen ska vi också ändra. Texten ska vara "Game Over" istället för "Press enter to start".
+### render() metoden
+I render() metoden ska vi också ändra. Texten ska vara "Game Over" istället för "Press enter to start".
 Men här vill vi ju även skriva ut hur många väggar det var som man klarade. Därför lägger vi till en andra textrad under 
 ```
         text = "Game over"
@@ -65,8 +66,8 @@ Uträkningen för vart på skärmen vi ska placera texten kanske ser lite inveck
 
 
 ***
-
-I handle_events() funktionen ska vi nu lägga till så man kommer tillbaka till Startskärmen om enter knappen trycks ned eller om fingret lyfts upp efter att ha tryckt på skärmen.
+### handle_events() metoden
+I handle_events() metoden ska vi nu lägga till så man kommer tillbaka till Startskärmen om enter knappen trycks ned eller om fingret lyfts upp efter att ha tryckt på skärmen.
 Allra sist i gameover.py lägger vi till
 ```
             # Om tangen trycks ner och den tangenten är 'retur' eller om fingret lyfts upp från skärmen.
