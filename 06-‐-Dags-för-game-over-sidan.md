@@ -47,7 +47,7 @@ lägger vi till
         self.walls_completed: int = 0
 ```
 
-I render funktionen ska vi också ändra. Texten ska vara "Game Over" istället för "Press enter to start".
+I render() funktionen ska vi också ändra. Texten ska vara "Game Over" istället för "Press enter to start".
 Men här vill vi ju även skriva ut hur många väggar det var som man klarade. Därför lägger vi till en andra textrad under 
 ```
         text = "Game over"
@@ -66,7 +66,7 @@ Uträkningen för vart på skärmen vi ska placera texten kanske ser lite inveck
 
 ***
 
-I handle_events funktionen ska vi nu lägga till så man kommer tillbaka till Startskärmen om enter knappen trycks ned eller om fingret lyfts upp efter att ha tryckt på skärmen.
+I handle_events() funktionen ska vi nu lägga till så man kommer tillbaka till Startskärmen om enter knappen trycks ned eller om fingret lyfts upp efter att ha tryckt på skärmen.
 Allra sist i gameover.py lägger vi till
 ```
             # Om tangen trycks ner och den tangenten är 'retur' eller om fingret lyfts upp från skärmen.
@@ -74,3 +74,5 @@ Allra sist i gameover.py lägger vi till
                 # Gå tillbaka till startskärmen
                 self.next_page = self.all_pages[Pages.Start]
 ```
+
+Låt oss nu göra lite små ändringar för att kunna testa.
