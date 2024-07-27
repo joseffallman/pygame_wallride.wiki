@@ -56,4 +56,4 @@ Innan vi är färdiga med loopen så vill vi kunna byta sida. Det är också enk
 ```
 
 Nu går det att testa att köra spelet. Tyvärr har vi ju inte skapat själva spel-sidan eller gameover sidan så inget roligt händer förutom att startsidans text visas på vit bakgrund.
-Så vi behöver skapa fler sidor, låt oss börja med att skapa en ny fil som får heta gameover.py
+Så vi behöver skapa fler sidor, låt oss börja med att skapa en ny fil som får heta [gameover.py](06-‐-Dags-för-game-over-sidan)
