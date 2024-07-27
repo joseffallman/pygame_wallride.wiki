@@ -18,9 +18,14 @@ class Pages(Enum):
 ```
 Varje siffra motsvarar ett ord och vi kan senare använda orden i koden för att enklare veta vad som menas.
 <br><br>
+## Objektorienterad Programmering
+Vi kommer nu använda objektorienterad programmering. Dvs att vi skapar klasser eller objekt som innehåller attribut och metoder (funktioner) som hör ihop. Olika klasser kan sen ärva attribut och metoder från sina föräldrar. I vårat spel kommer en sida att vara en klass och vi kommer börja med att göra  en överklass, lite som en förälder till de sidor vi senare ska skapa. Denna överklass eller förälder bestämmer vilka metoder och attribut som måste finnas och hjälper oss med sån kod som ska kunna köras på alla sidor.
+Vill man läsa mer går det att läsa på [wikipedia](https://sv.wikipedia.org/wiki/Objektorienterad_programmering)
+
+## Page()
 Låt oss nu skapa våran klass som bestämmer vad en sida ska göra och kunna göra.
 ```
-# Definera vad en sida ska innehålla för funktioner.
+# Definiera vad en sida ska innehålla för funktioner.
 class Page(ABC):
     """Abstract class to define a page."""
 
@@ -46,6 +51,6 @@ class Page(ABC):
         raise NotImplementedError
 ```
 
-Som du ser så är funktionerna render och hangle_events abstrakta och innehåller ingen egen kod. Detta är för att vi bara ser stommen här. Själva sidan kommer vi skapa nu, i en ny fil som heter [startpage.py](04-‐-Våran-första-riktiga-sida!)
+Som du ser så är metoderna render och hangle_events abstrakta och innehåller ingen egen kod. Detta är för att vi bara ser stommen här. Själva sidan kommer vi skapa nu, i en ny fil som heter [startpage.py](04-‐-Våran-första-riktiga-sida!)
 
 
